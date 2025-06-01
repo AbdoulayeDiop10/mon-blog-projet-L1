@@ -1,0 +1,296 @@
+*{
+    text-decoration: none;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('../image/arrier\ plan\ football.jpg');
+
+}
+
+header {
+  background-color: #1c01b3;
+  color: rgb(180, 166, 166);
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+header a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    margin-left: auto;
+    text-align: start;
+}
+header img {
+  height: 50px;
+  margin-left: 20px;
+}
+
+nav {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  font-size: 30px;
+    transition: font-size 0.3s ease;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    padding: 5px;
+}
+.baniere{
+  background-color: #04883b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+
+.article {
+  background-color: rgba(255, 255, 255, 0.6);
+  color: black;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.article h2 {
+  text-align: center;
+  color: #1c01b3;
+  font-size: 30px;
+}
+
+
+
+footer {
+  background-color: #1c01b3;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.contact-section {
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 10px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  padding: 10px
+}
+
+button {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.equipe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.membre {
+  background: #f0f8ff;
+  border-radius: 10px;
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.membre:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 119, 204, 0.3);
+  background: #e3f2fd;
+}
+
+.membre h3 {
+  color: #1c01b3;
+  margin-bottom: 10px;
+}
+
+.membre p {
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+.membre img{
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+.a-propos{
+  color: rgb(0, 0, 0);
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+}
+
+
+.membre5{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.membre5 img {
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+.membre5 h3 {
+  color: #1c01b3;
+  margin: 0 0 10px;
+}
+
+.membre5 p {
+  line-height: 1.6;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+@resposnse (max-width: 768px) {
+  .membre {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .membre5 {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .membre5 img {
+    margin-bottom: 20px;
+  }
+  
+  .membre5 p {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  .article {
+    width: 90%;
+    margin: 20px auto;
+  }
+  
+  .contact-section {
+    width: 90%;
+    margin: 20px auto;
+  }
+  
+  .equipe {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 600px) {
+  header img {
+    height: 40px;
+  }
+  
+  nav a {
+    font-size: 14px;
+  }
+  
+  .baniere {
+    font-size: 24px;
+  }
+  
+  .article h2 {
+    font-size: 24px;
+  }
+  
+  footer {
+    font-size: 14px;
+  }
+  
+  .contact-section {
+    padding: 20px;
+  }
+  
+  .membre {
+    width: 100%;
+    max-width: none;
+    padding: 15px;
+  }
+}
+
+
+
+
